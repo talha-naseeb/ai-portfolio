@@ -1,73 +1,108 @@
-# Welcome to your Lovable project
+# Syntax+ AI
 
-## Project info
+🚀 **AI-Powered Portfolio Assistant for Freelancers**
 
-**URL**: https://lovable.dev/projects/4de137fd-2a07-4198-a467-537a15e12a9e
+Transform your freelance workflow with an intelligent AI assistant that handles client interactions, project estimation, and scheduling - all from your portfolio.
 
-## How can I edit this code?
+## ✨ Features
 
-There are several ways of editing your application.
+- **10x Faster Response** - Instant AI-powered client communication
+- **24/7 AI Available** - Never miss a potential client inquiry
+- **95% Client Satisfaction** - Professional, consistent responses
+- **Smart Project Estimation** - AI-powered project scoping and pricing
+- **Automated Scheduling** - Seamless calendar integration
+- **Modern UI/UX** - Beautiful, responsive design with dark/light mode
 
-**Use Lovable**
+## 🛠️ Tech Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/4de137fd-2a07-4198-a467-537a15e12a9e) and start prompting.
+- **Frontend**: React 18 + TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS + shadcn/ui
+- **State Management**: TanStack Query
+- **Routing**: React Router DOM
+- **UI Components**: Radix UI primitives
+- **Form Handling**: React Hook Form + Zod validation
+- **Icons**: Lucide React
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🚀 Getting Started
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Node.js 18+ and npm (or use [nvm](https://github.com/nvm-sh/nvm#installing-and-updating))
+- Git
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Installation
 
-Follow these steps:
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd code-grow-ai
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
 
-# Step 3: Install the necessary dependencies.
-npm i
+4. **Open your browser**
+   Navigate to `http://localhost:5173` to see the application.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+## 📝 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run build:dev` - Build in development mode
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🏗️ Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── ui/             # shadcn/ui components
+│   ├── Header.tsx      # Navigation header
+│   ├── Hero.tsx        # Landing page hero section
+│   ├── Features.tsx    # Features showcase
+│   └── ...
+├── pages/              # Page components
+├── hooks/              # Custom React hooks
+├── lib/                # Utility functions
+└── assets/             # Static assets
 ```
 
-**Edit a file directly in GitHub**
+## 🎨 Customization
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The project uses Tailwind CSS with custom design tokens. You can customize:
 
-**Use GitHub Codespaces**
+- **Colors**: Edit `tailwind.config.ts` for theme colors
+- **Components**: Modify components in `src/components/`
+- **Styling**: Update global styles in `src/index.css`
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📱 Responsive Design
 
-## What technologies are used for this project?
+The application is fully responsive and optimized for:
+- Desktop (1024px+)
+- Tablet (768px - 1023px)
+- Mobile (320px - 767px)
 
-This project is built with:
+## 🤝 Contributing
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-## How can I deploy this project?
+## 📄 License
 
-Simply open [Lovable](https://lovable.dev/projects/4de137fd-2a07-4198-a467-537a15e12a9e) and click on Share -> Publish.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Can I connect a custom domain to my Lovable project?
+## 🆘 Support
 
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+If you encounter any issues or have questions, please [open an issue](../../issues) on GitHub.
